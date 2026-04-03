@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Brew Cafe</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    background: #2c2c2c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') no-repeat center/cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+footer {
+    background: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Urban Brew Cafe</h1>
+    <p>Fresh Coffee • Cozy Vibes • Bangalore</p>
+</header>
+
+<div class="hero">
+    Experience the Perfect Brew ☕
+</div>
+
+<div class="section">
+    <h2>Our Menu</h2>
+    <div class="menu">
+        <div class="card">
+            <h3>Espresso</h3>
+            <p>Strong & Bold</p>
+        </div>
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Smooth & Creamy</p>
+        </div>
+        <div class="card">
+            <h3>Latte</h3>
+            <p>Rich & Milky</p>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Visit Us</h2>
+    <p>Indiranagar, Bangalore</p>
+    <p>Open: 8AM - 10PM</p>
+</div>
+
+<footer>
+    <p>Contact: 9876543210</p>
+</footer>
+
+</body>
+</html>
